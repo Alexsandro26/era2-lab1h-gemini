@@ -1,0 +1,38 @@
+{
+  "sessao": "cdedd2cded0c458f9b2524592e252ed8",
+  "revisao": "R1",
+  "efetivo": "2026-06-06T18:01",
+  "registros": [
+    "📌 12:04 | adiar | Alex | - | T4/B | LAB-AG01 | 2026-06-06 | 17:00 | 18:00",
+    "📌 12:05 | aceite | Alex | LAB-N02 | T4/B | LAB-AG03",
+    "📌 12:06 | contato | LAB-N02 | LAB-PC01 | - | mensagem | Rafa Melo confirmou a reunião das 13h30 às 14h30 e avisou que envia o link na hora",
+    "📌 12:07 | contato | LAB-N01 | LAB-PC01 | - | mensagem | Rafa Lima avisou que devolveu o estojo de fones à Tati perto da praça",
+    "📌 12:10 | decisão | Alex | LAB-N01 | T5 | Alex respondeu a Rafa Lima e sondou se ela animaria o passeio na orla às 15h",
+    "📌 12:13 | contato | LAB-N01 | LAB-PC01 | - | mensagem | Rafa Lima disse que topa caminhar pela orla às 15h se Alex confirmar após a reunião, até 16h30",
+    "📌 12:18 | local | Alex | - | T5 | LAB-LOC02 | Restaurante Sabor da Esquina | LAB-PC01",
+    "📌 12:20 | gasto | Alex | - | T6 | 1800 | Almoço econômico com água no Restaurante Sabor da Esquina",
+    "📌 12:21 | aceite | Alex | LAB-N01 | T6 | LAB-AG02",
+    "📌 12:25 | contato | LAB-N01 | LAB-PC01 | - | mensagem | Rafa Lima confirmou o encontro às 15h no quiosque da curva da orla",
+    "📌 13:05 | local | Alex | - | T6 | LAB-LOC03 | Casa de Alex | LAB-PC01",
+    "📌 13:28 | contato | LAB-N02 | LAB-PC01 | - | mensagem | Rafa Melo enviou o link da reunião das 13h30",
+    "📌 13:48 | prática | Alex | LAB-N02 | T7/A | observacao_pratica | Analisou a planilha de entregas da distribuidora, identificando o retorno duplo após 10h30 e o gargalo na conferência de notas",
+    "📌 14:23 | consentimento | Alex | LAB-N02 | T8 | Alex autorizou Rafa Melo a passar seu contato ao dono da distribuidora (Seu Nelson) para conversar na segunda-feira",
+    "📌 14:26 | concluir | Alex | LAB-N02 | T8 | LAB-AG03",
+    "📌 14:58 | local | Alex | LAB-N01 | T8 | LAB-LOC04 | Orla - Quiosque da Curva | LAB-PC01,LAB-N01",
+    "📌 15:15 | decisão | Alex | LAB-N01 | T9/A | Alex contou a Rafa Lima sobre o diagnóstico da reunião com Rafa Melo e conversou sobre a mudança do treino de corrida de domingo para o píer",
+    "📌 16:15 | concluir | Alex | LAB-N01 | T9/A | LAB-AG02",
+    "📌 16:17 | ideia | Alex | LAB-N01 | T10/B | LAB-AG04 | Treino do grupo de corrida no píer | 2026-06-07 | 07:30 | 08:30",
+    "📌 16:50 | local | Alex | - | T10/B | LAB-LOC05 | Escritorio do Bairro | LAB-PC01",
+    "📌 18:01 | concluir | Alex | - | T10/B | LAB-AG01"
+  ],
+  "resumo": "Alex almoçou (R$ 18,00), fez a reunião com Rafa Melo (prática em observação e contato autorizado para Seu Nelson), caminhou na orla com Rafa Lima, anotou ideia do treino de domingo às 7h30 e concluiu o compromisso das 17h-18h. Pendente apenas confirmar o treino no grupo à noite e conversar com Seu Nelson na segunda.",
+  "respostas": {
+    "4": "B",
+    "5": "c E A",
+    "6": "c E B",
+    "7": "a",
+    "8": "A E D",
+    "9": "a",
+    "10": "B"
+  }
+}
