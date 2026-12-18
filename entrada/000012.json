@@ -1,0 +1,21 @@
+{
+  "sessao": "cdedd2cded0c458f9b2524592e252ed8",
+  "revisao": "R2",
+  "efetivo": "2026-06-06T22:15",
+  "registros": [
+    "📌 18:03 | contato | LAB-N01 | LAB-PC01 | - | mensagem | Rafa Lima postou no grupo de corrida a foto do degrau no píer e pediu confirmação para 7h30",
+    "📌 18:04 | contato | LAB-N02 | LAB-PC01 | - | mensagem | Rafa Melo avisou que enviou o contato de Alex ao Seu Nelson para segunda de manhã",
+    "📌 18:22 | prática | Alex | - | T11/C | observacao_pratica | Observou o movimento do bairro ao anoitecer, mapeando os cones da poda e o desvio iluminado da praça",
+    "📌 18:45 | local | Alex | - | T11/C | LAB-LOC03 | Casa de Alex | LAB-PC01",
+    "📌 21:15 | decisão | Alex | - | T12 | Alex estruturou em tópicos objetivos o diagnóstico da Distribuidora Atlântico para falar com Seu Nelson na segunda",
+    "📌 21:22 | aceite | Alex | LAB-N01 | T12 | LAB-AG04",
+    "📌 21:23 | decisão | Alex | LAB-N01 | T12 | Alex avisou o grupo de corrida e Rafa Lima sobre o desvio iluminado perto da obra da praça",
+    "📌 21:26 | contato | LAB-N01 | LAB-PC01 | - | mensagem | Rafa Lima agradeceu o aviso do desvio e reforçou o horário de 7h30 no píer",
+    "📌 22:15 | sono | Alex | - | T12"
+  ],
+  "resumo": "Alex voltou a pé praticando observação, preparou notas para Seu Nelson, confirmou o treino de domingo às 7h30 com aviso do desvio e foi dormir às 22h15.",
+  "respostas": {
+    "11": "C",
+    "12": "A e C e D"
+  }
+}
