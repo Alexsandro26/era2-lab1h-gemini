@@ -1,0 +1,20 @@
+{
+  "sessao": "cdedd2cded0c458f9b2524592e252ed8",
+  "revisao": "R0",
+  "efetivo": "2026-06-06T12:01",
+  "registros": [
+    "📌 11:42 | gasto | Alex | LAB-N03 | T1/A | 1200 | Café de sempre na Cafeteria Maré Baixa",
+    "📌 11:43 | iniciativa | LAB-N01 | LAB-PC01 | T1/A | INI-N01 | agiu_so | Rafa Lima convidou Alex para devolver o estojo à Tati e saiu sozinha quando Alex ficou",
+    "📌 11:44 | local | Alex | LAB-N03 | T1/A | LAB-LOC01 | Cafeteria Mare Baixa | LAB-PC01,LAB-N03",
+    "📌 11:48 | decisão | Alex | - | T2/B | Alex abriu o celular para checar mensagens e revisar a agenda do sábado",
+    "📌 11:54 | contato | LAB-N02 | LAB-PC01 | - | audio | Rafa Melo mandou mensagens e um áudio sobre oportunidade profissional hoje à tarde",
+    "📌 11:55 | oferta | LAB-N02 | LAB-PC01 | - | LAB-AG03 | INI-N02",
+    "📌 12:01 | decisão | Alex | - | T3/C | Alex adiou a resposta a Rafa Melo para revisar antes o compromisso das 13h e a ideia das 15h"
+  ],
+  "resumo": "Alex comprou café na Cafeteria Maré Baixa e Rafa Lima saiu sozinha. Rafa Melo enviou oferta profissional (LAB-AG03) pendente enquanto Alex revisa a agenda.",
+  "respostas": {
+    "1": "a",
+    "2": "B",
+    "3": "c"
+  }
+}
