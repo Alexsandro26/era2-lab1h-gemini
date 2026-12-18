@@ -1,0 +1,34 @@
+{
+  "sessao": "cdedd2cded0c458f9b2524592e252ed8",
+  "revisao": "R1",
+  "efetivo": "2026-06-06T18:01",
+  "registros": [
+    "📌 12:04 | adiar | Alex | - | T4/B | LAB-AG01 | 2026-06-06 | 17:00 | 18:00",
+    "📌 12:05 | aceite | Alex | LAB-N02 | T4/B | LAB-AG03",
+    "📌 12:07 | contato | LAB-N01 | LAB-PC01 | - | mensagem | Rafa Lima avisou que devolveu o estojo de fones à Tati",
+    "📌 12:10 | decisão | Alex | LAB-N01 | T5 | Alex respondeu a Rafa Lima sondando o passeio na orla às 15h",
+    "📌 12:13 | contato | LAB-N01 | LAB-PC01 | - | mensagem | Rafa Lima topou caminhar na orla às 15h se Alex confirmar depois da reunião",
+    "📌 12:18 | local | Alex | - | T5 | LAB-LOC02 | Restaurante Sabor da Esquina | LAB-PC01",
+    "📌 12:20 | gasto | Alex | - | T6 | 1800 | Almoço econômico com água no Restaurante Sabor da Esquina",
+    "📌 12:21 | aceite | Alex | LAB-N01 | T6 | LAB-AG02",
+    "📌 13:05 | local | Alex | - | T6 | LAB-LOC03 | Casa de Alex | LAB-PC01",
+    "📌 13:48 | prática | Alex | - | T7/A | observacao_pratica | Identificou retorno duplo após 10h30 e gargalo na doca ao analisar planilha da distribuidora",
+    "📌 14:23 | consentimento | Alex | LAB-N02 | T8 | Alex autorizou Rafa Melo a passar seu contato a Seu Nelson para segunda-feira",
+    "📌 14:26 | concluir | Alex | LAB-N02 | T8 | LAB-AG03",
+    "📌 14:58 | local | Alex | LAB-N01 | T8 | LAB-LOC04 | Orla - Quiosque da Curva | LAB-PC01,LAB-N01",
+    "📌 16:15 | concluir | Alex | LAB-N01 | T9/A | LAB-AG02",
+    "📌 16:17 | ideia | Alex | LAB-N01 | T10/B | LAB-AG04 | Treino do grupo de corrida no píer | 2026-06-07 | 07:30 | 08:30",
+    "📌 16:50 | local | Alex | - | T10/B | LAB-LOC05 | Escritorio do Bairro | LAB-PC01",
+    "📌 18:01 | concluir | Alex | - | T10/B | LAB-AG01"
+  ],
+  "resumo": "Alex almoçou (R$ 18), fez reunião com Rafa Melo, caminhou com Rafa Lima e concluiu a agenda das 17h. Pendentes: treino domingo e Seu Nelson segunda.",
+  "respostas": {
+    "4": "B",
+    "5": "c E A",
+    "6": "c E B",
+    "7": "a",
+    "8": "A E D",
+    "9": "a",
+    "10": "B"
+  }
+}
