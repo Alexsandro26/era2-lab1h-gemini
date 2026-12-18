@@ -1,0 +1,14 @@
+# MODELO INERTE. Instalar como .github/workflows/lab1h-pedidos.yml após autorização.
+name: LAB-1H pedido
+on:
+  push:
+    branches: [pedidos]
+    paths:
+      - 'entrada/*.json'
+permissions: {}
+jobs:
+  sinal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: 'true'
